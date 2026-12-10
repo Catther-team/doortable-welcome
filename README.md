@@ -1,5 +1,7 @@
 # Boas-vindas (KDE Plasma)
 
+> **Esse projeto é mantido pela Catther development.** O projeto foi escrito para o [projeto Doortable](https://github.com/Catther-team/Doortable).
+
 > **Este projeto foi feito por IA.** O código, a documentação e este README foram
 > escritos pelo Claude (IA da Anthropic), a partir de pedidos e revisões de uma pessoa.
 > Foi testado só de forma limitada (veja "Estado" no fim) e pode ter erros: leia e teste
