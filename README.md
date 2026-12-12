@@ -166,13 +166,13 @@ o tema, a foto, as regras de drivers (com um sysfs de mentira) e a janela.
 
 ## Estado
 
-Primeira versão. Testada com testes automáticos, em modo demonstração (Qt offscreen, estilo
+Terceira versão testada. Testada com máquinas com KDE, em modo demonstração (Qt offscreen, estilo
 Fusion e ícones Breeze) e instalando, removendo e purgando o `.deb` com um `plasma-welcome`
-simulado. **Ainda não foi testada num Plasma 6 real nem num Debian real.** Pontos que merecem
+simulado. **Já foi testado em um debian real.** Pontos que merecem
 atenção de quem testar:
 
 - a aplicação de tema e de cor de destaque (depende da versão do Plasma);
-- os atalhos do Discover por `appstream://`;
+- os atalhos da catther-store por `appstream://`;
 - as regras de drivers (são heurísticas de PCI) e a instalação via `pkexec`;
 - o desvio dos arquivos do `plasma-welcome` (o nome do arquivo foi tomado como
   `org.kde.plasma-welcome.desktop`; confira se bate com o do seu sistema).
