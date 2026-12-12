@@ -40,10 +40,10 @@ No rodapé, a caixa **"Mostrar esta janela ao iniciar"** liga e desliga a abertu
 
 ### Baixar apps
 
-- Botão para abrir o Discover, mais atalhos para "Programas instalados" e "Atualizações".
-- Sugestões (Firefox, VLC, LibreOffice, GIMP, Kdenlive, OBS Studio, Discord, Steam) que abrem o
-  Discover direto no programa (`appstream://`). Se o programa não estiver nas fontes ativas,
-  o Discover não vai achá-lo.
+- Botão para abrir a catther store, mais atalhos para "Programas instalados" e "Atualizações".
+- Sugestões (LibreOffice, GIMP, Kdenlive, OBS Studio, Discord, Steam e outros) que abrem 
+  a catther storedireto no programa (`appstream://`). Se o programa não estiver nas fontes ativas,
+  a catther-store não vai achá-lo.
 - Se o Flatpak estiver instalado e o Flathub não estiver ativo, há um botão para ativá-lo
   **só para o seu usuário** (`flatpak remote-add --user`).
 
